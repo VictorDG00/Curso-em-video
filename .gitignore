@@ -1,0 +1,22 @@
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Cache e bytecode
+__pycache__/
+*.pyc
+
+# Mypy
+.mypy_cache/
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Variáveis de ambiente / segredos
+.env
+
+# Outros
+*.log
+.DS_Store
