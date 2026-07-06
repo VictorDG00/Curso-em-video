@@ -26,14 +26,28 @@ Projeto C
 
 ---
 
-# Curso intensivo de Python Eric Matthes
+# Curso intensivo de Python by: Eric Matthes
 
-## Parte I
+## Parte I Conceitos básicos
 
-## Parte II
+## Parte II Projetos
 
 ### Projeto Space Invader
 
 ### Projeto Gerando Dados
 
 ### Projeto Web App
+
+---
+
+# Programador Autodidata by: Cory Althoff
+
+## Parte I Introdução
+
+## Parte II Programacao POO
+
+## Parte III Ferramentas de programação
+
+## Parte IV Ciencia da Computação
+
+---
