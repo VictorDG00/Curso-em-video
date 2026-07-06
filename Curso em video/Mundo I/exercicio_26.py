@@ -1,4 +1,5 @@
 """
+https://youtu.be/23UOVEetNPY?si=MAXFbRDXfkYi1igA
 Faça um programa que leia uma frase pelo teclado e mostre:
 ‣Quantas vezes aparece a letra "A".
 ‣Em que posição ela aparece a primeira vez
